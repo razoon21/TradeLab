@@ -1,6 +1,6 @@
 /* TradeLab : service worker. Garde l'app en cache pour qu'elle s'ouvre même sans réseau.
    Les données Binance ne sont jamais mises en cache (toujours en direct). */
-const V = 'tradelab-3004c9a366';
+const V = 'tradelab-8271d872d9';
 const SHELL = ['./', './manifest.webmanifest', './icons/icon-180.png', './icons/icon-192.png', './icons/icon-512.png', './icons/favicon-32.png'];
 
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL))); self.skipWaiting(); });
